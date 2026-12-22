@@ -396,7 +396,7 @@ $string['words_per_minute_desc'] = 'Words per minute';
 $string['wpm'] = "WPM";
 $string['wpm_compared_to_class_average'] = '{$a} WPM compared to class average';
 $string['wractivityreport'] = 'Writing activity report';
-$string['writingdashboard'] = 'Authory Writing Dashboard';
+$string['writingdashboard'] = 'Authory.tech Writing Dashboard';
 $string['ws_prereq_enablewebservices'] = 'Web services are disabled. <a href="{$a->url}">Enable web services</a> in Site administration → Server → Web services → Overview.';
 $string['ws_prereq_heading'] = 'Action required: Moodle web services must be configured';
 $string['ws_prereq_restprotocol'] = 'The REST protocol is not enabled. <a href="{$a->url}">Enable the REST protocol</a> in Site administration → Server → Web services → Manage protocols.';

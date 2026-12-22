@@ -321,4 +321,4 @@ $string['words_per_minute_desc'] = 'Paraules per minut';
 $string['wpm'] = 'PPM';
 $string['wractivityreport'] = 'Informe d\'activitat d\'escriptura';
 $string['writing_analytics'] = 'Analítica d\'escriptura';
-$string['writingdashboard'] = 'Tauler d\'escriptura d\'Authory';
+$string['writingdashboard'] = 'Tauler d\'escriptura d\'Authory.tech';
