@@ -241,4 +241,4 @@ $string['word_len_mean_des'] = 'La longitud promedio de palabra es calculada al 
 $string['words_per_minute'] = 'Velocidad de escritura';
 $string['words_per_minute_desc'] = 'Palabras por minuto';
 $string['wractivityreport'] = 'Reporte de actividad de Escritura';
-$string['writingdashboard'] = 'Panel de escritura de Authory';
+$string['writingdashboard'] = 'Panel de escritura de Authory.tech';
